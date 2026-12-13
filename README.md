@@ -9,7 +9,7 @@ Package license: Apache-2.0 AND LGPL-2.1-only AND MIT
 
 Summary: Fast HTML5 parser with CSS selectors.
 
-Documentation: https://selectolax.readthedocs.io
+Documentation: https://selectolax.readthedocs.io/
 
 Current build status
 ====================
